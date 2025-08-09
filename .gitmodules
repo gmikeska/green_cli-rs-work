@@ -1,0 +1,6 @@
+[submodule "green_cli"]
+	path = green_cli
+	url = https://github.com/Blockstream/green_cli.git
+[submodule "green_cli-rs"]
+	path = green_cli-rs
+	url = https://github.com/gmikeska/green_cli-rs.git
